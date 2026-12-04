@@ -35,3 +35,19 @@
 15	git checkout Herramientas
 16	git add herramientas.txt bitácora.txt
 	git commit -m "Paso 16"
+17	git checkout master
+18	git merge Herramientas	No hace falta obligar a que sea recursivo pq 
+				lo va a ser si o si. Aparecen conflictos que hay 
+				que solucionar
+	solucionar conflictos en bitacora.txt manualmente
+	git add bitácora.txt
+	git commit
+19 	git merge DatosPersonales	No hace falta obligar a que sea recursivo pq 
+					lo va a ser si o si. Aparecen conflictos que hay 
+					que solucionar
+	solucionar conflictos en bitacora.txt manualmente
+	git add bitácora.txt
+	git commit
+20	edit bitácora.txt
+	git add bitácora.txt
+	git commit -m "Paso 20"
