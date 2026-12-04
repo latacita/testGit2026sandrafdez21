@@ -1,11 +1,15 @@
 %%==================================================================%%
 %%                 Métodos de Desarrollo - Test de Git              %%
 %%==================================================================%%
-%% Alumno (Apellidos, Nombre):                                      %%
+%% Alumno (Apellidos, Nombre): Fernández Pellón, Sandra             %%
 %%==================================================================%%
 
  Paso   Acción                       Notas
 ====== ============================ ================================
+1	git clone (dirección URL)
+2	git branch DatosPersonales
+3	editar datosPrueba.txt
+4	editar bitácora.txt
 5	git add bitácora.txt datosPrueba.txt
 	git commit -m "Paso 05"
 6	git checkout master
