@@ -6,3 +6,12 @@
 
  Paso   Acción                       Notas
 ====== ============================ ================================
+5	git add bitácora.txt datosPrueba.txt
+	git commit -m "Paso 05"
+6	git checkout master
+7	git branch Herramientas
+	git checkout Herramientas
+8	touch herramientas.txt
+	editar herramientas.txt
+9	git add bitácora.txt herramientas.txt
+	git commit -m "Paso 09"
