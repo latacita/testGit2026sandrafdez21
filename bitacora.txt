@@ -6,3 +6,16 @@
 
  Paso   Acción                       Notas
 ====== ============================ ================================
+10	edit herramientas.txt
+11	git stash
+	git checkout master
+12	git push origin DatosPersonales
+13	Si se hace una fusión de la rama DatosPersonales en master podrá ser 
+	Fast-Forward, ya que en master no se ha realizado ningún commit desde
+	que se creo la rama DatosPersonales.
+	Si se hace una fusión de la rama Herramientas en master también podrá 
+	ser Fast-Forward, ya que en master no se ha realizado ningún commit desde
+	que se creo la rama Herramientas.
+14	edit bitácora.txt
+	git add bitácora.txt
+	git commit -m "Paso 14"
