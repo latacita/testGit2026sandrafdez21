@@ -51,3 +51,16 @@
 20	edit bitácora.txt
 	git add bitácora.txt
 	git commit -m "Paso 20"
+21	git tag FusionTerminada
+22	git push origin master		Alguien ha modificado algo, por lo que tenemos que					comprobar que ha sido
+	git pull origin master		Se ha modificado el fichero datosPruebas.txt y 
+					existen conflictos por solucionar.
+	solucionar conflictos
+	git add datosPrueba.txt
+	git commit
+	git push origin master
+	git push origin FusionTerminada
+23	edit bitácora
+	git add bitácora.txt
+	git commit -m "Paso 23"
+	git push origin master
