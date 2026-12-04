@@ -64,3 +64,12 @@
 	git add bitácora.txt
 	git commit -m "Paso 23"
 	git push origin master
+
+*****IMPORTANTE: La respuesta al paso 13 está mal debido a que interpreté mal el enunciado.
+La respuesta buena sería:
+	Si se hace una fusión de la rama DatosPersonales en master podrá ser 
+	Fast-Forward, ya que en master no se ha realizado ningún commit desde
+	que se creo la rama DatosPersonales.
+	Si, posteriormente se hace una fusión de la rama Herramientas 
+	en master será recursiva, ya que en master ya se encuentra todo lo
+	añadido tras la fusión de DatosPersonales y en ambos casos se modifica un fichero 	común que es bitácora.txt.
