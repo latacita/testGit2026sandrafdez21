@@ -15,3 +15,6 @@
 	editar herramientas.txt
 9	git add bitácora.txt herramientas.txt
 	git commit -m "Paso 09"
+15	git checkout Herramientas
+16	git add herramientas.txt bitácora.txt
+	git commit -m "Paso 16"
